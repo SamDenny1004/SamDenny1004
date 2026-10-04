@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi. I'm Sam Denny 👋
 
-<!--
-**SamDenny1004/SamDenny1004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Application Support Engineer -> Data Analyst | SQL · Power BI · Excel · Python**
 
-Here are some ideas to get you started:
+Curremtly I'm an Application Support Engineer with 4+ yrs experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- *Querying:* SQL
+- *Visualization:* Power BI
+- *Spreadsheets:* Excel (formulas, pivot tables, power query, VBA Macros, dashboards)
+- *Domain knowledge:* Legal and insurance applications, billing and reconciliation
+
+## 📊 Featured Projects
+- *[Billing Reconciliation & Variance Analysis Dashboard](link-to-repo)*: Power BI dashboard that tracks billing variances and highlights mismatches.
+
+## 🎯 Currently
+- Building portfolio projects with real-world style datasets
+- Looking for Data Analyst opportunities in India
+
+## 📫 Connect with me
+- LinkedIn: [www.linkedin.com/in/sam-dhanraj-denny-x-42355a132]
+- Email: [sdxdhanraj1004@gmail.com]
