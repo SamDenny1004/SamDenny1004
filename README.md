@@ -2,7 +2,7 @@
 
 **Application Support Engineer -> Data Analyst | SQL · Power BI · Excel · Python**
 
-Curremtly I'm an Application Support Engineer with 4+ yrs experience.
+Currently I'm an Application Support Engineer with 4+ yrs experience.
 
 ## 🛠️ Skills
 - *Querying:* SQL
