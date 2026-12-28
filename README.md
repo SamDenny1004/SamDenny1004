@@ -18,5 +18,5 @@ Currently I'm an Application Support Engineer with 4+ yrs experience.
 - Looking for Data Analyst opportunities in India
 
 ## 📫 Connect with me
-- LinkedIn: [www.linkedin.com/in/sam-dhanraj-denny-x-42355a132]
+- LinkedIn: [www.linkedin.com/in/sam-dhanraj-denny]
 - Email: [sdxdhanraj1004@gmail.com]
